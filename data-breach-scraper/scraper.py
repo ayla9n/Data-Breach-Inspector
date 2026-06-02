@@ -86,7 +86,7 @@ finally:
     driver.quit()
 
 if data:
-    with open("./data/raw_breaches.csv", "w", newline="", encoding="utf-8") as f:
+    with open("./data/raw_data_breaches.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=data[0].keys())
         writer.writeheader()
         writer.writerows(data)
