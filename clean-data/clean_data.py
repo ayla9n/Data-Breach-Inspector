@@ -50,7 +50,7 @@ one_hot = pd.concat(
     axis=1
 )
 
-df = pd.concat([df, one_hot], axis=1)
+# df = pd.concat([df, one_hot], axis=1)
 df = df.copy()
 
 print(df.info())
@@ -60,4 +60,4 @@ print(df.head())
 exploded = df.explode("compromised_data_list")
 print(exploded["compromised_data_list"].value_counts())
 
-df.to_csv("./data/clean_data_breaches.csv", index=False)
+df.to_csv("./data/data_breaches.csv", index=False)
